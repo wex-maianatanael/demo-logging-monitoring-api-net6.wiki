@@ -6,3 +6,6 @@ Sidebar
   - [Demo.Application](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Demo.Application)
   - [Demo.Domain](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Demo.Domain)
   - [Demo.Infra.Repository](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Demo.Infra.Repository)
+- [Serilog](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Serilog)
+- [OpenTelemetry](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/OpenTelemetry)
+- [Jaeger](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Jaeger)
