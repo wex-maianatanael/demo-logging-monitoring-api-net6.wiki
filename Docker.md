@@ -1,3 +1,16 @@
 🚧 
 ## Images
 [SQL Server](https://hub.docker.com/_/microsoft-mssql-server)
+
+## Setup SQL Server instance locally
+
+Command to run the SQL Server DB image:
+
+```
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=Myp4ssw0rd!" -p 1433:1433 -d --name sqlserverdb mcr.microsoft.com/mssql/server:2022-latest
+```
+
+Credentials to get access to the DB server locally:
+
+<img width="240" alt="image" src="https://user-images.githubusercontent.com/97063562/235325269-49cb98a1-3b49-4210-8b0b-ee1c39e0053c.png">
+
