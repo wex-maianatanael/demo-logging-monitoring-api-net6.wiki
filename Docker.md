@@ -3,7 +3,7 @@
 The steps covered by this page will let us to setup the environment manually, step by step. Down the road, we're gonna setup the docker compose file, so we'll be able to setup all the environment using only one command.
 
 ## Images
-[SQL Server](https://hub.docker.com/_/microsoft-mssql-server) - `mcr.microsoft.com/mssql/server:2022-latest`
+- [SQL Server](https://hub.docker.com/_/microsoft-mssql-server) - `mcr.microsoft.com/mssql/server:2022-latest`
 
 ## Setup instance of SQL Server 2022 locally
 
