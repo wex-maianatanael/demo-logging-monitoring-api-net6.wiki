@@ -1,4 +1,4 @@
-Sidebar
+# Sidebar
 
-- [Project Layers](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki)
-  - [Demo.Application](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Demo.Application)
+- ## [Project Layers](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki)
+  - ### [Demo.Application](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Demo.Application)
