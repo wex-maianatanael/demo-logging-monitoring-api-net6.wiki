@@ -25,3 +25,4 @@ Once the docker image is up and running, we'll be able to access the DB server v
 External Refs.:
 
 - [Deploy and connect to SQL Server Linux Containers - Microsoft Official Doc.](https://learn.microsoft.com/en-us/sql/linux/sql-server-linux-docker-container-deployment?view=sql-server-ver16&pivots=cs1-bash)
+- [SQL Server connection strings](https://www.connectionstrings.com/sql-server/)
