@@ -1,4 +1,4 @@
-Sidebar 
+Sidebar
 
 [Home](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki)
 - [Project Layers](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Project-Layers)
