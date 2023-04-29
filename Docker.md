@@ -2,7 +2,7 @@
 ## Images
 [SQL Server](https://hub.docker.com/_/microsoft-mssql-server)
 
-## Setup SQL Server instance locally
+## Setup instance of SQL Server 2022 locally
 
 Command to run the SQL Server DB image:
 
