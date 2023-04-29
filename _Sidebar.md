@@ -1,4 +1,4 @@
-Test
+Sidebar
 
-- [[TestSidebar]]
-  - [[TestSidebar#blah]] = [link to repo](https://github.com/wexinc/gf-mwd-edge-core-pkg)
+- [[Project Layers]]
+  - [[Demo.Application]] = [](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Demo.Application)
