@@ -1,6 +1,6 @@
 🚧 
 
-The steps covered by this page will let us to setup the environment manually, step by step. Down the road we're gonna setup the docker compose file, so we'll be able to setup all the environment using only one command.
+The steps covered by this page will let us to setup the environment manually, step by step. Down the road, we're gonna setup the docker compose file, so we'll be able to setup all the environment using only one command.
 
 ## Images
 [SQL Server](https://hub.docker.com/_/microsoft-mssql-server)
