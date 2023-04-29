@@ -1,11 +1,16 @@
 Sidebar
 
 [Home](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki)
-- [Project Layers](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Project-Layers)
+- Project Layers
   - [Demo.Api](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Demo.Api)
   - [Demo.Application](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Demo.Application)
   - [Demo.Domain](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Demo.Domain)
   - [Demo.Infra.Repository](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Demo.Infra.Repository)
-- [Serilog](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Serilog)
-- [OpenTelemetry](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/OpenTelemetry)
-- [Jaeger](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Jaeger)
+- Logging/Monitoring Setup
+  - [Serilog](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Serilog)
+  - [OpenTelemetry](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/OpenTelemetry)
+  - [Jaeger](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Jaeger)
+- How to run locally
+  - [Docker](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Docker)
+  - [Docker Compose](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Docker-Compose)
+  
