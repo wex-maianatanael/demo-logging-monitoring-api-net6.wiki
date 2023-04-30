@@ -4,6 +4,8 @@ The steps covered by this page will let us to setup the environment manually, st
 
 ## Images
 - [SQL Server](https://hub.docker.com/_/microsoft-mssql-server) - `mcr.microsoft.com/mssql/server:2022-latest`
+- Splunk
+- Jaeger
 
 ## Setup instance of SQL Server 2022 locally
 
