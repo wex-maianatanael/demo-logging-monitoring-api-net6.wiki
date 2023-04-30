@@ -9,4 +9,6 @@
 ## Bases (Super Types)
 ![image](https://user-images.githubusercontent.com/97063562/235349431-af071e32-b956-4e22-a58c-278586007f36.png)
 
+## Repository Contracts
+![image](https://user-images.githubusercontent.com/97063562/235349471-484ed948-66c8-4872-bdcc-628d430f9248.png)
 
