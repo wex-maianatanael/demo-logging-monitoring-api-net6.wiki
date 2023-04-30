@@ -1,6 +1,8 @@
 Sidebar
 
 [Home](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki)
+- DDD (Domain Driven Design)
+  - [Overview](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/DDD)
 - Project Layers
   - [Demo.Api](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Demo.Api)
   - [Demo.Application](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Demo.Application)
