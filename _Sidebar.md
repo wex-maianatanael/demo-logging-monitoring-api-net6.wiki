@@ -11,7 +11,7 @@ Sidebar
 - Logging/Monitoring Setup
   - [Serilog](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Serilog)
   - [Splunk](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Splunk)
-  - [HealthChecks]()
+  - [HealthChecks](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/HealthChecks)
   - [OpenTelemetry](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/OpenTelemetry)
   - [Jaeger](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Jaeger)
 - How to run locally
