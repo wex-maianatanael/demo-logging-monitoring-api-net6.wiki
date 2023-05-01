@@ -20,6 +20,8 @@
 
 ## Persistence
 
+![image](https://user-images.githubusercontent.com/97063562/235543735-44a68a5b-ebda-4631-b6d5-ac9d7c1bbe3d.png)
+
 ℹ️ _The red arrow indicates the related component in the architecture diagram._
 
 ![image](https://user-images.githubusercontent.com/97063562/235349771-587e1a18-6def-4e59-9fe5-ddf1ee3e1adf.png)
