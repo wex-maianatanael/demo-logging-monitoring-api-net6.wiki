@@ -4,7 +4,7 @@ The steps covered by this page will let us to setup the environment manually, st
 
 ## Images
 - [SQL Server](https://hub.docker.com/_/microsoft-mssql-server) - `mcr.microsoft.com/mssql/server:2022-latest`
-- Splunk
+- [Splunk](https://hub.docker.com/r/splunk/splunk) - `splunk/splunk`
 - Jaeger
 
 ## Setup instance of SQL Server 2022 locally
@@ -30,3 +30,5 @@ External Refs.:
 
 - [Deploy and connect to SQL Server Linux Containers - Microsoft Official Doc.](https://learn.microsoft.com/en-us/sql/linux/sql-server-linux-docker-container-deployment?view=sql-server-ver16&pivots=cs1-bash)
 - [SQL Server connection strings](https://www.connectionstrings.com/sql-server/)
+
+## Setup Splunk locally
