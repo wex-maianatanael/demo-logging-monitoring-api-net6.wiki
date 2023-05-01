@@ -54,7 +54,7 @@ Put the following credentials to log in:
 
 <img width="751" alt="image" src="https://user-images.githubusercontent.com/97063562/235477396-dc34ffa2-282c-45f4-a581-f2121cd0a278.png">
 
-Setup HTTP Event Collector and get the token to integrate the app with Splunk
+Setup `HTTP Event Collector` and get the `token` to integrate the app with Splunk.
 
 Go to the menu: `Settings` > `Data inputs`
 
