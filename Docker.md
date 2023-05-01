@@ -53,3 +53,8 @@ Put the following credentials to log in:
 - Password: `Myp4ssw0rd!`
 
 <img width="751" alt="image" src="https://user-images.githubusercontent.com/97063562/235477396-dc34ffa2-282c-45f4-a581-f2121cd0a278.png">
+
+Go to the menu: `Settings` > `Data inputs`
+
+<img width="420" alt="image" src="https://user-images.githubusercontent.com/97063562/235478026-c120e815-121d-434f-bdf6-1554845d096b.png">
+
