@@ -36,5 +36,7 @@ External Refs.:
 Command to run the Splunk image:
 
 ```
-$ docker run -d -p 8000:8000 -e "SPLUNK_START_ARGS=--accept-license" -e "SPLUNK_PASSWORD=<password>" --name splunk splunk/splunk:latest
+$ docker run -d -p 8000:8000 -p 8088:8088 -e "SPLUNK_START_ARGS=--accept-license" -e "SPLUNK_PASSWORD=<password>" --name splunk splunk/splunk:latest
 ```
+
+ℹ️ The `8088` port is necessary because the HTTP Event Collector is assigned to this port.
