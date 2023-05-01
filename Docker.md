@@ -89,7 +89,7 @@ Put the following credentials to log in:
 ℹ️ When working with healthchecks, docker has a DNS to refer to the localhost url:
   - `http://host.docker.internal:<port>/<route>`
 
-## Setup Jaeger
+## Setup Jaeger locally
 
 Running docker image:
 
