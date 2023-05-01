@@ -12,6 +12,8 @@
 
 ## Domain Services
 
+![image](https://user-images.githubusercontent.com/97063562/235542831-3d94008c-e4fe-47f9-957d-557a47a6699c.png)
+
 ℹ️ _The red arrow indicates the related component in the architecture diagram._
 
 ![image](https://user-images.githubusercontent.com/97063562/235349332-8c3d2668-2285-4d18-8bce-2bed8f4f23ee.png)
