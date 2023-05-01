@@ -7,7 +7,7 @@ The steps covered by this page will let us to setup the environment manually, st
 - [Splunk](https://hub.docker.com/r/splunk/splunk) - `splunk/splunk`
 - Jaeger
 
-## Setup instance of SQL Server 2022 locally
+## Setup SQL Server 2022 locally
 
 Command to run the SQL Server DB image:
 
@@ -32,3 +32,9 @@ External Refs.:
 - [SQL Server connection strings](https://www.connectionstrings.com/sql-server/)
 
 ## Setup Splunk locally
+
+Command to run the Splunk image:
+
+```
+$ docker run -d -p 8000:8000 -e "SPLUNK_START_ARGS=--accept-license" -e "SPLUNK_PASSWORD=<password>" --name splunk splunk/splunk:latest
+```
