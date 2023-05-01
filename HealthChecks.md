@@ -1,4 +1,4 @@
-🚧 
+Just as an example we've implemented a healthcheck to guarantee our database (EF Context) is working.
 
 ## EF DbContext health check
 
