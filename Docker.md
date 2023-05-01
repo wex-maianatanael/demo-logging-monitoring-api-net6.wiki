@@ -40,3 +40,9 @@ docker run -d -p 8000:8000 -p 8088:8088 -e "SPLUNK_START_ARGS=--accept-license" 
 ```
 
 ℹ️ The `8088` port is necessary because the HTTP Event Collector is assigned to use this port.
+
+Once the image is up and running, check if the Splunk is running:
+
+`http://localhost:8000`
+
+<img width="755" alt="image" src="https://user-images.githubusercontent.com/97063562/235476908-9b9a8fb2-ff9d-4b76-a041-e017609fcf57.png">
