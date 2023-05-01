@@ -43,7 +43,7 @@ docker run -d -p 8000:8000 -p 8088:8088 -e "SPLUNK_START_ARGS=--accept-license" 
 
 Once the image is up and running, check if the Splunk is running:
 
-`http://localhost:8000`
+Url: `http://localhost:8000`
 
 <img width="755" alt="image" src="https://user-images.githubusercontent.com/97063562/235476908-9b9a8fb2-ff9d-4b76-a041-e017609fcf57.png">
 
@@ -54,7 +54,7 @@ Put the following credentials to log in:
 
 <img width="751" alt="image" src="https://user-images.githubusercontent.com/97063562/235477396-dc34ffa2-282c-45f4-a581-f2121cd0a278.png">
 
-### Now it's time to setup the `HTTP Event Collector` and get the `token` to integrate the app with Splunk:
+### Now it's time to setup the HTTP Event Collector and get the token to integrate the app with Splunk:
 
 1. Go to the menu: `Settings` > `Data inputs`
 
