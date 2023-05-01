@@ -4,7 +4,7 @@
 
 ## Application Service
 
-![image](https://user-images.githubusercontent.com/97063562/235542390-eb072144-0a32-4765-a132-93b1fbcbbfc9.png)
+![image](https://user-images.githubusercontent.com/97063562/235544034-031cf663-f749-4f08-9ab4-38e29a0d0293.png)
 
 ℹ️ _The red arrow indicates the related component in the architecture diagram._
 
