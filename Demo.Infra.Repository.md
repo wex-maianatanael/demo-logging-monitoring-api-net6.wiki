@@ -12,6 +12,8 @@
 
 ## Bases (Layer Super Type)
 
+![image](https://user-images.githubusercontent.com/97063562/235543582-07b417df-14d0-431a-81b8-78342a90653f.png)
+
 ℹ️ _The red arrow indicates the related component in the architecture diagram._
 
 ![image](https://user-images.githubusercontent.com/97063562/235349741-0f269c1b-30e0-4bc6-a488-0ab0d8a479ab.png)
