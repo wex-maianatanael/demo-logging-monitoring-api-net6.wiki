@@ -81,3 +81,8 @@ Generate a token to be used by our application:
 ℹ️ When working with healthchecks, docker has a DNS to refer to the localhost url: `http://host.docker.internal:<port>/<route>`
 
 ## Setup Jaeger
+
+Running docker image:
+```
+docker run --name jaeger -p 13133:13133 -p 16686:16686 -p 4317:55680 -d --restart=unless-stopped jaegertracing/opentelemetry-all-in-one
+```
