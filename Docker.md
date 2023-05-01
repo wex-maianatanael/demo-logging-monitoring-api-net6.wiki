@@ -79,3 +79,5 @@ Generate a token to be used by our application:
 <img width="669" alt="image" src="https://user-images.githubusercontent.com/97063562/235480365-89dace5c-ac04-4a82-b17e-848bd4a86a73.png">
 
 ℹ️ When working with healthchecks, docker has a DNS to refer to the localhost url: `http://host.docker.internal:<port>/<route>`
+
+## Setup Jaeger
