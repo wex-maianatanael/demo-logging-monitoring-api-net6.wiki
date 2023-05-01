@@ -12,7 +12,7 @@ The steps covered by this page will let us to setup the environment manually, st
 Command to run the SQL Server DB image:
 
 ```
-docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=Myp4ssw0rd!" -p 1433:1433 -d --name sqlserverdb mcr.microsoft.com/mssql/server:2022-latest
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=Myp4ssw0rd!" -p 1433:1433 -d --name sqlserverdb --restart=unless-stopped mcr.microsoft.com/mssql/server:2022-latest
 ```
 
 Once the docker image is up and running, we'll be able to access the DB server via SSMS using the following credentials:
@@ -36,7 +36,7 @@ External Refs.:
 Command to run the Splunk image:
 
 ```
-docker run -d -p 8000:8000 -p 8088:8088 -e "SPLUNK_START_ARGS=--accept-license" -e "SPLUNK_PASSWORD=Myp4ssw0rd!" --name splunk splunk/splunk:latest
+docker run -d -p 8000:8000 -p 8088:8088 -e "SPLUNK_START_ARGS=--accept-license" -e "SPLUNK_PASSWORD=Myp4ssw0rd!" --name splunk --restart=unless-stopped splunk/splunk:latest
 ```
 
 ℹ️ The `8088` port is necessary because the HTTP Event Collector is assigned to use this port.
