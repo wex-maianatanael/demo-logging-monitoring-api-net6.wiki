@@ -20,6 +20,8 @@
 
 ## Bases (Super Types)
 
+![image](https://user-images.githubusercontent.com/97063562/235543096-1c0848a9-e44b-4d71-a671-75e3f5e7e580.png)
+
 ℹ️ _The red arrow indicates the related component in the architecture diagram._
 
 ![image](https://user-images.githubusercontent.com/97063562/235349431-af071e32-b956-4e22-a58c-278586007f36.png)
