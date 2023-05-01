@@ -4,7 +4,7 @@
 
 ## API
 
-![image](https://user-images.githubusercontent.com/97063562/235542243-2f61de60-35a1-4a26-bcc4-804ee6ad5169.png)
+![image](https://user-images.githubusercontent.com/97063562/235544188-905ebf2b-6c07-41df-abd3-5c8369a98056.png)
 
 ℹ️ _The red arrow indicates the related component in the architecture diagram._
 
