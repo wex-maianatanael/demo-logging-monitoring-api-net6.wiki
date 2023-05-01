@@ -65,3 +65,10 @@ Setup the `HTTP Event Collector`:
 Setup `Global Settings` for the `HTTP Event Collector`:
 
 <img width="852" alt="image" src="https://user-images.githubusercontent.com/97063562/235479465-5630cc90-81bb-4b47-bf4f-0cd1d5ee46d4.png">
+
+Generate a token to be used by our application:
+
+<img width="909" alt="image" src="https://user-images.githubusercontent.com/97063562/235479719-9e814a3a-4967-4a9d-94aa-a9ba36acf8aa.png">
+
+<img width="716" alt="image" src="https://user-images.githubusercontent.com/97063562/235479909-16f02aca-3653-4da0-a71b-9d587ba605f8.png">
+
