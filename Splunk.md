@@ -22,6 +22,8 @@ Generate a token to be used by our application:
 
 <img width="718" alt="image" src="https://user-images.githubusercontent.com/97063562/235480151-34773a4b-df4c-4cea-8909-b4cdff9a4548.png">
 
+Check the setup summary:
+
 <img width="668" alt="image" src="https://user-images.githubusercontent.com/97063562/235480314-ff174d2d-c30a-4aa7-bc79-5623250b048b.png">
 
 <img width="669" alt="image" src="https://user-images.githubusercontent.com/97063562/235480365-89dace5c-ac04-4a82-b17e-848bd4a86a73.png">
