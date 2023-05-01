@@ -20,7 +20,7 @@ Generate a token to be used by our application:
 
 <img width="716" alt="image" src="https://user-images.githubusercontent.com/97063562/235479909-16f02aca-3653-4da0-a71b-9d587ba605f8.png">
 
-Select the index to our `HTTP Event Collector`:
+Select or create the index to our `HTTP Event Collector`:
 
 <img width="718" alt="image" src="https://user-images.githubusercontent.com/97063562/235480151-34773a4b-df4c-4cea-8909-b4cdff9a4548.png">
 
