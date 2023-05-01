@@ -60,3 +60,4 @@ Go to the menu: `Settings` > `Data inputs`
 
 Setup the `HTTP Event Collector`:
 
+<img width="755" alt="image" src="https://user-images.githubusercontent.com/97063562/235478940-91f5533c-0101-4294-b617-92a70df23778.png">
