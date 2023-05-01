@@ -83,6 +83,11 @@ Generate a token to be used by our application:
 ## Setup Jaeger
 
 Running docker image:
+
 ```
 docker run --name jaeger -p 13133:13133 -p 16686:16686 -p 4317:55680 -d --restart=unless-stopped jaegertracing/opentelemetry-all-in-one
 ```
+ℹ️ As we can see above, there are three ports being used by the image:
+  - One for healthcheck: `13133`
+  - One for UI (we can access via browser): `16686` 
+  - The one we're gonna use to send our apps tracing: `4317`
