@@ -46,3 +46,9 @@ Once the image is up and running, check if the Splunk is running:
 `http://localhost:8000`
 
 <img width="755" alt="image" src="https://user-images.githubusercontent.com/97063562/235476908-9b9a8fb2-ff9d-4b76-a041-e017609fcf57.png">
+
+Put the following credentials to log in:
+
+- User: `admin`
+- Password: `Myp4ssw0rd!`
+
