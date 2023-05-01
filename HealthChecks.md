@@ -19,3 +19,4 @@ Just as an example, we've implemented a healthcheck to guarantee our database (E
 For more details about implementing healthchecks:
 
  - [AspNetCore.Diagnostics.HealthChecks](https://github.com/Xabaril/AspNetCore.Diagnostics.HealthChecks) - Github
+   - This repo has very interesting features, including a UI to handle healthchecks which we can use to implement different types of healthchecks to our applications.
