@@ -1,14 +1,26 @@
 🚧 
 
 ## Domain Entities
+
+ℹ️ _The red arrow indicates the related component in the architecture diagram._
+
 ![image](https://user-images.githubusercontent.com/97063562/235349248-8610f742-bc97-4b0a-932c-27f4d85e211b.png)
 
 ## Domain Services
+
+ℹ️ _The red arrow indicates the related component in the architecture diagram._
+
 ![image](https://user-images.githubusercontent.com/97063562/235349332-8c3d2668-2285-4d18-8bce-2bed8f4f23ee.png)
 
 ## Bases (Super Types)
+
+ℹ️ _The red arrow indicates the related component in the architecture diagram._
+
 ![image](https://user-images.githubusercontent.com/97063562/235349431-af071e32-b956-4e22-a58c-278586007f36.png)
 
 ## Repository Contracts
+
+ℹ️ _The red arrow indicates the related component in the architecture diagram._
+
 ![image](https://user-images.githubusercontent.com/97063562/235349471-484ed948-66c8-4872-bdcc-628d430f9248.png)
 
