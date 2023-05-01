@@ -105,4 +105,6 @@ docker run --name jaeger -p 13133:13133 -p 16686:16686 -p 4317:55680 -d --restar
 
 Once the docker image is up and running, we can try to access Jaeger:
 
+Url: `http://localhost:16686`
+
 <img width="683" alt="image" src="https://user-images.githubusercontent.com/97063562/235535299-ffbe5f39-aaf8-4d06-86cb-0d9b01fc9fc0.png">
