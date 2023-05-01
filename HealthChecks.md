@@ -2,4 +2,20 @@
 
 ## EF DbContext health check
 
+`Program.cs` class:
+
+ - Adding the service:
+
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/97063562/235537775-3f7f40cc-281d-4d2c-9e23-23b0e2661906.png">
+
+ - Adding the middleware:
+
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/97063562/235537802-4798dab3-a08b-4062-8251-68f9517bff6e.png">
+
+ - Accessing the healthcheck in the browser:
+
 <img width="332" alt="image" src="https://user-images.githubusercontent.com/97063562/235536103-b8cda659-b9a6-49f9-ab65-9207d6c42a34.png">
+
+For more details about implementing healthchecks:
+
+ - [AspNetCore.Diagnostics.HealthChecks](https://github.com/Xabaril/AspNetCore.Diagnostics.HealthChecks)
