@@ -28,6 +28,8 @@
 
 ## Repository Contracts
 
+![image](https://user-images.githubusercontent.com/97063562/235543222-810d3d25-8de3-4dcc-b7b3-30b8f204b40b.png)
+
 ℹ️ _The red arrow indicates the related component in the architecture diagram._
 
 ![image](https://user-images.githubusercontent.com/97063562/235349471-484ed948-66c8-4872-bdcc-628d430f9248.png)
