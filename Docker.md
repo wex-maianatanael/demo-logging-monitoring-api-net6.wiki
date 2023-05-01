@@ -91,7 +91,7 @@ Put the following credentials to log in:
 
 ## Setup Jaeger locally
 
-Running docker image:
+Command to run the Jaeger image:
 
 ```
 docker run --name jaeger -p 13133:13133 -p 16686:16686 -p 4317:55680 -d --restart=unless-stopped jaegertracing/opentelemetry-all-in-one
