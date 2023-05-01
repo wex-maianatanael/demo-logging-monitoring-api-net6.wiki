@@ -4,6 +4,8 @@
 
 ## Domain Entities
 
+![image](https://user-images.githubusercontent.com/97063562/235542682-15f1dd48-13c0-453d-b569-e51aac8c3586.png)
+
 ℹ️ _The red arrow indicates the related component in the architecture diagram._
 
 ![image](https://user-images.githubusercontent.com/97063562/235349248-8610f742-bc97-4b0a-932c-27f4d85e211b.png)
