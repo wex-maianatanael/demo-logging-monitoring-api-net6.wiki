@@ -1,6 +1,6 @@
 🚧 
 
-## Setup splunk
+## Setup HTTP Event Collector and get the token to integrate the app with Splunk
 
 Go to the menu: `Settings` > `Data inputs`
 
