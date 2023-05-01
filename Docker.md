@@ -56,5 +56,5 @@ Put the following credentials to log in:
 
 Go to the menu: `Settings` > `Data inputs`
 
-<img width="420" alt="image" src="https://user-images.githubusercontent.com/97063562/235478026-c120e815-121d-434f-bdf6-1554845d096b.png">
+<img width="540" alt="image" src="https://user-images.githubusercontent.com/97063562/235478026-c120e815-121d-434f-bdf6-1554845d096b.png">
 
