@@ -52,3 +52,4 @@ Put the following credentials to log in:
 - User: `admin`
 - Password: `Myp4ssw0rd!`
 
+<img width="751" alt="image" src="https://user-images.githubusercontent.com/97063562/235477396-dc34ffa2-282c-45f4-a581-f2121cd0a278.png">
