@@ -24,7 +24,7 @@ Once the docker image is up and running, we'll be able to access the DB server v
 
 <img width="520" alt="image" src="https://user-images.githubusercontent.com/97063562/235325269-49cb98a1-3b49-4210-8b0b-ee1c39e0053c.png">
 
-ℹ️ Once the SQL server image is running, we'll need to run the `update-database` command to create the tables via migrations (EF Core).
+ℹ️ Once the SQL server image is running, we'll need to run the `update-database` command (via package manager console - visual studio) to create the tables via migrations (EF Core).
 
 External Refs.:
 
