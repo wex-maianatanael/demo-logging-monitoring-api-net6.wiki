@@ -16,6 +16,14 @@ builder.Services.AddOpenTelemetryTracing(b =>
     .AddOtlpExporter(options => { options.Endpoint = new Uri("http://localhost:4317"); });
 });
 ```
+ℹ️ This setup is applicable to these package versions:
+
+```
+    <PackageReference Include="OpenTelemetry.Contrib.Instrumentation.EntityFrameworkCore" Version="1.0.0-beta2" />
+    <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.2.0-rc2" />
+    <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.0.0-rc9" />
+    <PackageReference Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.0.0-rc9" />
+```
 
 ## Understanding some log information
 
