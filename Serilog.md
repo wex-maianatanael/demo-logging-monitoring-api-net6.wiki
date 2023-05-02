@@ -2,9 +2,32 @@
 
 ## Setup
 
+In order to setup the way we log information using Serilog, we can create a configuration in the `appsettings.json` file that will be used by Serilog to handle logs. It looks like this one here:
+
+```
+  "Serilog": { // Serilog configuration setup
+    "MinimumLevel": {
+      "Default": "Information",
+      "Override": {
+        "Microsoft.AspNetCore": "Warning",
+        "Demo.Api": "Debug",
+        "Demo.Application": "Debug",
+        "Demo.Domain": "Debug",
+        "Demo.Infra.Repository": "Debug",
+        "System": "Warning",
+        "Microsoft.Hosting.Diagnostics": "Warning"
+      }
+    }
+  }
+```
+
 ### Providers
 
+A provider is the same as a destination of the logs. So, we can send our logs to the console, debug, etc. In the codes below (filter section) we show some examples of providers.
+
 ### Filters
+
+Filters are used to define the log levels we're planning to show on each defined provider.
 
 When using filters we must be aware that it's composed by the following structure: `Provider + Category + Minimum Level`
 
@@ -36,6 +59,33 @@ Here is an example on how we can setup filters in the `appsettings.json` file:
       "LogLevel": {
         "Default": "Debug",
         "Microsoft.AspNetCore": "Information"
+      }
+    }
+  }
+```
+
+It's also possible to define a global setup for the logging. With this, we avoid replicating the categories and minimum levels in different filters.
+
+```
+  "Logging": {
+    "LogLevel": { // Global setup
+      "Default": "Information",
+      "Demo.Api": "Debug",
+      "Demo.Application": "Debug",
+      "Demo.Domain": "Debug",
+      "Demo.Infra.Repository": "Debug",
+      "Microsoft.AspNetCore": "Warning"
+    },
+    "Console": { // Provider
+      "FormatterName": "json",
+      "FormatterOptions": {
+        "SingleLine": true,
+        "IncludeScopes": true,
+        "TimestampFormat": "HH:mm:ss",
+        "UseUtcTimestamp": true,
+        "JsonWriterOptions": {
+          "Indented": true
+        }
       }
     }
   }
