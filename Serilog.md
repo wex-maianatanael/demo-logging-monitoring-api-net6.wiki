@@ -14,12 +14,12 @@ Here is an example on how we can setup filters in the `appsettings.json` file:
   "Logging": {
     "Console": { //Provider
       "LogLevel": {
-        "Default": "Information",
-        "Demo.Api": "Debug",
-        "Demo.Application": "Debug",
-        "Demo.Domain": "Debug",
-        "Demo.Infra.Repository": "Debug",
-        "Microsoft.AspNetCore": "Warning"
+        "Default": "Information", //Minimum level
+        "Demo.Api": "Debug", //Category
+        "Demo.Application": "Debug", //Category
+        "Demo.Domain": "Debug", //Category
+        "Demo.Infra.Repository": "Debug", //Category
+        "Microsoft.AspNetCore": "Warning" //Category
       },
       "FormatterName": "json",
       "FormatterOptions": {
