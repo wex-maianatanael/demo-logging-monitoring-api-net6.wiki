@@ -6,7 +6,7 @@
 
 Part of the setup is done via Serilog setup as we can see below:
 
-- Based on the `Serilog.Sinks.Splunk`, the provider used to integrate with Splunk is `EventCollector`, that's why it was added in the Serilog config. There are other parameters that we could use for the `EventCollector`, but only `HTTP Event`
+- Based on the `Serilog.Sinks.Splunk`, the provider used to integrate with Splunk is `EventCollector`, that's why it was added in the Serilog config. There are other parameters that we could use for the `EventCollector`, but only `HTTP Event Collector` (1st one) and the generated token, see the splunk setup in the docker page in this wiki, were used.
 
 ```
 builder.Host.UseSerilog((context, loggerConfig) =>
