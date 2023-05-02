@@ -11,6 +11,6 @@
 
 ![image](https://user-images.githubusercontent.com/97063562/235575786-af8fc9a8-bc4b-4d03-b0f5-7605554e340e.png)
 
-4. You'll see some traces that you can click to see the details:
+4. You'll see some traces that you can click to check the details:
 
 ![image](https://user-images.githubusercontent.com/97063562/235575927-5b1a4abf-b0ee-4479-ac96-a528ee15b710.png)
