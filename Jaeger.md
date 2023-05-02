@@ -9,7 +9,7 @@
 
 ## Setup
 
-🚧 
+ℹ️ The jaeger tool will be listening the events in the `4317` port defined when running the docker image for jaeger. So, the setup for jaeager is implemented in the same place as the opentelemetry in the `progrma.cs` class.
 
 ## External Refs.
 - [Jaeger](https://www.jaegertracing.io/) - Tool Official website.
