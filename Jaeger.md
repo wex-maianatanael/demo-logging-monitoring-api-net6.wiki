@@ -23,7 +23,7 @@ builder.Services.AddOpenTelemetryTracing(b =>
 });
 ```
 
-⚠️ For a better tracing experience, would be nice implementing a client to consume the API and setup the OpenTelemetry in there as well. The setup is pretty much the same as it was implemented in the API, except by the `EntityFramework instrumentation`.
+⚠️ For a better tracing experience, would be nice implementing a client to consume the API and setup the OpenTelemetry in there as well. The setup is pretty much the same as it was implemented in the API, except by the `EntityFramework instrumentation`. Once the client is implemented and sending requests to the API, we'll be able to see all the steps traced from the client to the api.
 
 ## External Refs.
 - [Jaeger](https://www.jaegertracing.io/) - Tool Official website.
