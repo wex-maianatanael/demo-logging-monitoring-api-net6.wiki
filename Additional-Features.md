@@ -30,9 +30,41 @@ app.UseProblemDetails(); // using hellang middleware
 
 ## Custom Middleware
 
-There is a custom middleware in the project to handle critical exceptions. The class `ApplicationException` was used just for test purpose, in a real world, a better or more specific class should be used.
+There is a custom middleware in the project to handle critical exceptions. The class `ApplicationException` was used just for test purpose, in a real world, a better or more specific class should be used. This middleware is activated when `Rethrow` method showed above is executed. Note that this method is typed with the same class the middleware is expecting to handle.
+
+`Progrma.cs` class:
 
 ```
 app.UseMiddleware<CriticalExceptionMiddleware>();
 ```
 
+The middleware class:
+
+```
+    public class CriticalExceptionMiddleware
+    {
+        private readonly RequestDelegate _next;
+        private readonly ILogger<CriticalExceptionMiddleware> _logger;
+
+        public CriticalExceptionMiddleware(RequestDelegate next, ILogger<CriticalExceptionMiddleware> logger)
+        {
+            _next = next;
+            _logger = logger;
+        }
+
+        public async Task InvokeAsync(HttpContext context)
+        {
+            try
+            {
+                await _next(context);
+            }
+            catch (ApplicationException ex)
+            {
+                if(ex.Message.Contains("database"))
+                {
+                    _logger.LogCritical(ex, "Fatal error occurred in the application.");
+                }
+            }
+        }
+    }
+```
