@@ -24,7 +24,7 @@ Once the docker image is up and running, we'll be able to access the DB server v
 
 ℹ️ Once the SQL server image is running, we'll need to run the `update-database` command (via package manager console - visual studio) to create the tables via migrations (EF Core).
 
-External Refs.:
+### External Refs.
 
 - [Deploy and connect to SQL Server Linux Containers - Microsoft Official Doc.](https://learn.microsoft.com/en-us/sql/linux/sql-server-linux-docker-container-deployment?view=sql-server-ver16&pivots=cs1-bash)
 - [SQL Server connection strings](https://www.connectionstrings.com/sql-server/)
