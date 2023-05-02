@@ -42,11 +42,15 @@ builder.Host.UseSerilog((context, loggerConfig) =>
 });
 ```
 
-### Providers
+## Providers
+
+ℹ️ this section is just for explanation, the final setup is covered in the setup section above.
 
 A provider is the same as a destination of the logs. So, we can send our logs to the console, debug, etc. In the codes below (filter section) we show some examples of providers.
 
-### Filters
+## Filters
+
+ℹ️ this section is just for explanation, the final setup is covered in the setup section above.
 
 Filters are used to define the log levels we're planning to show on each defined provider.
 
