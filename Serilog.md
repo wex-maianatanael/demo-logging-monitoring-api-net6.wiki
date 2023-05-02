@@ -94,5 +94,6 @@ It's also possible to define a global setup for the logging. With this, we avoid
 ```
 
 ## External Refs.
+- [Logging in .NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-6.0)
 - [Serilog](https://serilog.net/)
 - [Serilog.Sinks.Splunk](https://github.com/serilog-contrib/serilog-sinks-splunk)
