@@ -23,6 +23,25 @@ In order to setup the way we log information using Serilog, we can create a conf
   }
 ```
 
+`Program.cs` file:
+
+```
+builder.Logging.ClearProviders();
+//builder.Logging.AddJsonConsole();
+//builder.Logging.AddDebug();
+
+builder.Host.UseSerilog((context, loggerConfig) =>
+{
+    loggerConfig
+        .ReadFrom.Configuration(context.Configuration)
+        .WriteTo.Console()
+        .Enrich.WithExceptionDetails()
+        .Enrich.FromLogContext()
+        .Enrich.With<ActivityEnricher>()
+        .WriteTo.EventCollector(@"http://localhost:8088", "c6a495bb-187d-4ee6-89e4-b29c08b1980f");
+});
+```
+
 ### Providers
 
 A provider is the same as a destination of the logs. So, we can send our logs to the console, debug, etc. In the codes below (filter section) we show some examples of providers.
