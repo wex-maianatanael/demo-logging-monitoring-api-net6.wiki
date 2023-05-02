@@ -1,6 +1,6 @@
 ## Overview 
 
-This an intermediate component that communicates with the `Application Service` and `Presentation` layers.
+This an intermediate component that communicates with the `Application` and `Presentation` layers.
 
 ## API
 
