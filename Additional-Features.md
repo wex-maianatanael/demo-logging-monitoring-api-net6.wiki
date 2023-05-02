@@ -28,6 +28,10 @@ builder.Services.AddProblemDetails(options =>
 app.UseProblemDetails(); // using hellang middleware
 ```
 
+This is how it looks in the swagger:
+
+![image](https://user-images.githubusercontent.com/97063562/235559746-4347b70d-1a2a-4f16-a00c-3bd94fe9c95b.png)
+
 ## Custom Middleware
 
 There is a custom middleware in the project to handle critical exceptions. The class `ApplicationException` was used just for test purpose, in a real world, a better or more specific class should be used. This middleware is activated when `Rethrow` method showed above is executed. Note that this method is typed with the same class the middleware is expecting to handle.
