@@ -18,6 +18,9 @@ builder.Services.AddOpenTelemetryTracing(b =>
 ```
 ℹ️ This setup is applicable to these package versions:
 
+ - Notice they are release candidate versions
+ - For newer package versions, the setup can possibly be different
+
 ```
     <PackageReference Include="OpenTelemetry.Contrib.Instrumentation.EntityFrameworkCore" Version="1.0.0-beta2" />
     <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.2.0-rc2" />
