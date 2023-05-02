@@ -28,6 +28,23 @@ builder.Services.AddOpenTelemetryTracing(b =>
     <PackageReference Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.0.0-rc9" />
 ```
 
+In the `BaseDomainService.cs` class there are some events that were added so, we'll be able to visualize them in the jaeger tool.
+
+```
+        public virtual async Task<List<TEntity>> GetAllAsync()
+        {
+            _logger.LogDebug("Getting all {TEntity}s from database.", typeof(TEntity).Name);
+
+            Activity.Current?.AddEvent(new ActivityEvent("Event - Getting data from database"));
+            
+            var result = await _repository.GetAllAsync();
+            
+            Activity.Current?.AddEvent(new ActivityEvent("Event - Retrieved data from database"));
+
+            return result;
+        }
+```
+
 ## Understanding some log information
 
 The fields below are returned by the logs so here goes a brief explanation about them.
