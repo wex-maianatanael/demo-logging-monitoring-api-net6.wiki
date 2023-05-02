@@ -9,3 +9,4 @@
 
 - [DDD - Introduction](https://learn.microsoft.com/en-us/archive/msdn-magazine/2009/february/best-practice-an-introduction-to-domain-driven-design) - Microsoft Official Doc.
 - [DDD - Microservices](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/ddd-oriented-microservice) - Microsoft Official Doc.
+- [SOLID](https://learn.microsoft.com/en-us/shows/Visual-Studio-Toolbox/SOLID-Design-Patterns) - Microsoft presentation (video)
