@@ -1,5 +1,3 @@
-🚧 
-
 ## Overview
 
 In this page you'll find some features that were included in the project to improve the way we handle exceptions.
