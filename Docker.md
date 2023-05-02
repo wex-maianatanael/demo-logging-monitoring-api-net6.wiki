@@ -20,7 +20,7 @@ Once the docker image is up and running, we'll be able to access the DB server v
 - Server: `localhost`
 - Port: `1433`
 
-<img width="520" alt="image" src="https://user-images.githubusercontent.com/97063562/235325269-49cb98a1-3b49-4210-8b0b-ee1c39e0053c.png">
+![image](https://user-images.githubusercontent.com/97063562/235325269-49cb98a1-3b49-4210-8b0b-ee1c39e0053c.png)
 
 ℹ️ Once the SQL server image is running, we'll need to run the `update-database` command (via package manager console - visual studio) to create the tables via migrations (EF Core).
 
@@ -43,48 +43,48 @@ Once the image is up and running, check if the Splunk is running:
 
 Url: `http://localhost:8000`
 
-<img width="755" alt="image" src="https://user-images.githubusercontent.com/97063562/235476908-9b9a8fb2-ff9d-4b76-a041-e017609fcf57.png">
+![image](https://user-images.githubusercontent.com/97063562/235476908-9b9a8fb2-ff9d-4b76-a041-e017609fcf57.png)
 
 Put the following credentials to log in:
 
 - User: `admin`
 - Password: `Myp4ssw0rd!`
 
-<img width="751" alt="image" src="https://user-images.githubusercontent.com/97063562/235477396-dc34ffa2-282c-45f4-a581-f2121cd0a278.png">
+![image](https://user-images.githubusercontent.com/97063562/235477396-dc34ffa2-282c-45f4-a581-f2121cd0a278.png)
 
 ### Now it's time to setup the HTTP Event Collector and get the token to integrate the app with Splunk:
 
 1. Go to the menu: `Settings` > `Data inputs`
 
-<img width="540" alt="image" src="https://user-images.githubusercontent.com/97063562/235478026-c120e815-121d-434f-bdf6-1554845d096b.png">
+![image](https://user-images.githubusercontent.com/97063562/235478026-c120e815-121d-434f-bdf6-1554845d096b.png)
 
 2. Setup the `HTTP Event Collector`:
 
-<img width="755" alt="image" src="https://user-images.githubusercontent.com/97063562/235478940-91f5533c-0101-4294-b617-92a70df23778.png">
+![image](https://user-images.githubusercontent.com/97063562/235478940-91f5533c-0101-4294-b617-92a70df23778.png)
 
 3. Setup `Global Settings` for the `HTTP Event Collector`:
 
-<img width="852" alt="image" src="https://user-images.githubusercontent.com/97063562/235479465-5630cc90-81bb-4b47-bf4f-0cd1d5ee46d4.png">
+![image](https://user-images.githubusercontent.com/97063562/235479465-5630cc90-81bb-4b47-bf4f-0cd1d5ee46d4.png)
 
 4. Generate a token to be used by our application:
 
-<img width="909" alt="image" src="https://user-images.githubusercontent.com/97063562/235479719-9e814a3a-4967-4a9d-94aa-a9ba36acf8aa.png">
+![image](https://user-images.githubusercontent.com/97063562/235479719-9e814a3a-4967-4a9d-94aa-a9ba36acf8aa.png)
 
 5. Let's set a name to our `HTTP Event Collector`:
 
-<img width="716" alt="image" src="https://user-images.githubusercontent.com/97063562/235479909-16f02aca-3653-4da0-a71b-9d587ba605f8.png">
+![image](https://user-images.githubusercontent.com/97063562/235479909-16f02aca-3653-4da0-a71b-9d587ba605f8.png)
 
 6. Select or create the index to our `HTTP Event Collector`:
 
-<img width="718" alt="image" src="https://user-images.githubusercontent.com/97063562/235480151-34773a4b-df4c-4cea-8909-b4cdff9a4548.png">
+![image](https://user-images.githubusercontent.com/97063562/235480151-34773a4b-df4c-4cea-8909-b4cdff9a4548.png)
 
 7. Check the setup summary:
 
-<img width="668" alt="image" src="https://user-images.githubusercontent.com/97063562/235480314-ff174d2d-c30a-4aa7-bc79-5623250b048b.png">
+![image](https://user-images.githubusercontent.com/97063562/235480314-ff174d2d-c30a-4aa7-bc79-5623250b048b.png)
 
 8. Get the generated token:
 
-<img width="669" alt="image" src="https://user-images.githubusercontent.com/97063562/235480365-89dace5c-ac04-4a82-b17e-848bd4a86a73.png">
+![image](https://user-images.githubusercontent.com/97063562/235480365-89dace5c-ac04-4a82-b17e-848bd4a86a73.png)
 
 ℹ️ When working with healthchecks, docker has a DNS to refer to the localhost url:
   - `http://host.docker.internal:<port>/<route>`
@@ -105,4 +105,4 @@ Once the docker image is up and running, we can try to access Jaeger:
 
 Url: `http://localhost:16686`
 
-<img width="683" alt="image" src="https://user-images.githubusercontent.com/97063562/235535299-ffbe5f39-aaf8-4d06-86cb-0d9b01fc9fc0.png">
+![image](https://user-images.githubusercontent.com/97063562/235535299-ffbe5f39-aaf8-4d06-86cb-0d9b01fc9fc0.png)
