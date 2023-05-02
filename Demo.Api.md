@@ -1,7 +1,3 @@
-## Overview 
-
-This an intermediate component that communicates with the `Application` and `Presentation` layers.
-
 ## API
 
 ![image](https://user-images.githubusercontent.com/97063562/235544188-905ebf2b-6c07-41df-abd3-5c8369a98056.png)
