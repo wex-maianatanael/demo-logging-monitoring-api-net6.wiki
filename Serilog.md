@@ -95,3 +95,4 @@ It's also possible to define a global setup for the logging. With this, we avoid
 
 ## External Refs.
 - [Serilog](https://serilog.net/)
+- [Serilog.Sinks.Splunk](https://github.com/serilog-contrib/serilog-sinks-splunk)
