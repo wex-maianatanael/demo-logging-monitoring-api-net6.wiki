@@ -1,4 +1,6 @@
-🚧 
+## Overview
+
+Serilog is a third-party logging framework that enable us to use the concept of [semantic logging](https://softwareengineering.stackexchange.com/questions/312197/benefits-of-structured-logging-vs-basic-logging) (structured logging).
 
 ## Setup
 
