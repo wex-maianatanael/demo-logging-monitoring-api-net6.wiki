@@ -1,6 +1,6 @@
 ## Overview
 
-
+> _"Domain-Driven Design(DDD) is a collection of principles and patterns that help developers craft elegant object systems. Properly applied it can lead to software abstractions called domain models. These models encapsulate complex business logic, closing the gap between business reality and code."_
 
 ## Architecture Components
 ![image](https://user-images.githubusercontent.com/97063562/235349866-2e28c010-e711-4222-84f9-e34af61b7e4f.png)
