@@ -21,6 +21,8 @@ builder.Host.UseSerilog((context, loggerConfig) =>
 });
 ```
 
+![image](https://user-images.githubusercontent.com/97063562/235688366-4c91a9d6-19cf-44f0-9be6-16d61a7a9038.png)
+
 ## External Refs.
 
 - [Splunk Alerts](https://docs.splunk.com/Documentation/SplunkCloud/latest/Alert/Aboutalerts) - Framework Official Doc.
