@@ -18,6 +18,8 @@ Just as an example, we've implemented a healthcheck to guarantee our database (E
 
 <img width="520" alt="image" src="https://user-images.githubusercontent.com/97063562/235536103-b8cda659-b9a6-49f9-ab65-9207d6c42a34.png">
 
+## External Refs.
+
 For more details about implementing healthchecks:
 
  - [AspNetCore.Diagnostics.HealthChecks](https://github.com/Xabaril/AspNetCore.Diagnostics.HealthChecks) - Github
