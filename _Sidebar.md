@@ -18,7 +18,7 @@ Sidebar
 - How to run locally
   - [Docker](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Docker)
   - [Docker Compose](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Docker-Compose)
-- Checking the logs/tracing
+- Checking logs/tracing
   - [Splunk](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Checking-logs-Splunk)
   - [Jaeger](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Checking-tracing-Jaeger)
   
