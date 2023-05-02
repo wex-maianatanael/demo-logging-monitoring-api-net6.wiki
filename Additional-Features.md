@@ -30,5 +30,9 @@ app.UseProblemDetails(); // using hellang middleware
 
 ## Custom Middleware
 
-There is a custom middleware in the project to handle critical exceptions. The class `ApplicationException` was used just for test purpose, in a real world a better or more specific class should be used. In order 
+There is a custom middleware in the project to handle critical exceptions. The class `ApplicationException` was used just for test purpose, in a real world, a better or more specific class should be used.
+
+```
+app.UseMiddleware<CriticalExceptionMiddleware>();
+```
 
