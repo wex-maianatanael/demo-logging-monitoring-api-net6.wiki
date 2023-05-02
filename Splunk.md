@@ -4,7 +4,22 @@
 
 ## Setup
 
-🚧 
+Part of the setup is done via Serilog setup as we can see below:
+
+- Based on the `Serilog.Sinks.Splunk`, the provider used to integrate with Splunk is `EventCollector`, that's why it was added in the Serilog config.
+
+```
+builder.Host.UseSerilog((context, loggerConfig) =>
+{
+    loggerConfig
+        .ReadFrom.Configuration(context.Configuration)
+        .WriteTo.Console()
+        .Enrich.WithExceptionDetails()
+        .Enrich.FromLogContext()
+        .Enrich.With<ActivityEnricher>()
+        .WriteTo.EventCollector(@"http://localhost:8088", "c6a495bb-187d-4ee6-89e4-b29c08b1980f");
+});
+```
 
 ## External Refs.
 
