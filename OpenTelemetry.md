@@ -4,7 +4,18 @@
 
 ## Setup
 
-🚧 
+`Program.cs` class:
+
+```
+builder.Services.AddOpenTelemetryTracing(b =>
+{
+    b.SetResourceBuilder(
+        ResourceBuilder.CreateDefault().AddService(builder.Environment.ApplicationName))
+    .AddAspNetCoreInstrumentation()
+    .AddEntityFrameworkCoreInstrumentation()
+    .AddOtlpExporter(options => { options.Endpoint = new Uri("http://localhost:4317"); });
+});
+```
 
 ## Understanding some log information
 
