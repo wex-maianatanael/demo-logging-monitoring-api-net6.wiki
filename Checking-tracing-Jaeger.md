@@ -1,5 +1,7 @@
 ## How to check the traces
 
+ℹ️ Before proceeding with steps below, it will be necessary to follow the steps described in the Docker page (in the sidebar) and also make some requests in the API (swagger).
+
 1. Access the url:
     - `http://localhost:16686/search`
 
