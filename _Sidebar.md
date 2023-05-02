@@ -14,6 +14,7 @@ Sidebar
   - [HealthChecks](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/HealthChecks)
   - [OpenTelemetry](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/OpenTelemetry)
   - [Jaeger](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Jaeger)
+  - [Additional Features](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Additional-Features)
 - How to run locally
   - [Docker](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Docker)
   - [Docker Compose](https://github.com/wex-maianatanael/demo-logging-monitoring-api-net6/wiki/Docker-Compose)
