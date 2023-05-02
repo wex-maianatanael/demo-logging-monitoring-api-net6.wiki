@@ -32,7 +32,7 @@ This is how it looks in the swagger:
 
 ## Custom Middleware
 
-There is a custom middleware in the project to handle critical exceptions. The class `ApplicationException` was used just for test purpose, in a real world, a better or more specific class should be used. This middleware is activated when `Rethrow` method showed above is executed. Note that this method is typed with the same class the middleware is expecting to handle.
+There is a custom middleware in the project to handle critical exceptions. The class `ApplicationException` was used just for test purpose, in a real world, a better or more specific class should be used (e.g. `DbUpdateException.cs` for EF Core exceptions). This middleware is activated when `Rethrow` method showed above is executed. Note that this method is typed with the same class the middleware is expecting to handle.
 
 `Progrma.cs` class:
 
