@@ -5,6 +5,8 @@
 
 ## Understanding some log information
 
+The fields below are returned by the logs so here goes a brief explanation about them.
+
 ![image](https://user-images.githubusercontent.com/97063562/235555113-108e2bec-d6ff-4385-a422-c63fc0a9ed77.png)
 
 ## External Refs.
