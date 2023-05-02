@@ -1,5 +1,3 @@
-🚧 
-
 ## How to search the logs
 
 1. Once you're authenticated in the Splunk platform (docker image), access the url: `http://localhost:8000/en-US/app/search/search`
