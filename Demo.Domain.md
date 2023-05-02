@@ -1,7 +1,3 @@
-## Overview
-
-🚧 
-
 ## Domain Entities
 
 ![image](https://user-images.githubusercontent.com/97063562/235542682-15f1dd48-13c0-453d-b569-e51aac8c3586.png)
