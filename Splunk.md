@@ -29,4 +29,6 @@ builder.Host.UseSerilog((context, loggerConfig) =>
 
 ## External Refs.
 
+Something that would be nice to implement, is about Splunk alerts, here is the link to the docs:
+
 - [Splunk Alerts](https://docs.splunk.com/Documentation/SplunkCloud/latest/Alert/Aboutalerts) - Framework Official Doc.
