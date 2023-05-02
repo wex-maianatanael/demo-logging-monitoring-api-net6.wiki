@@ -5,7 +5,11 @@ The steps covered by this page will let us to setup the environment manually, st
 - [Splunk](https://hub.docker.com/r/splunk/splunk) - `docker pull splunk/splunk`
 - [Jaeger](https://hub.docker.com/r/jaegertracing/opentelemetry-all-in-one) - `docker pull jaegertracing/opentelemetry-all-in-one`
 
-ℹ️ For the API, you can generate the image locally running the `docker build` command and then run the API image. But, just to simplify things, you can run the `Demo.Api` profile.
+ℹ️ For the API, you can generate the image locally running the `docker build` command and then run the API image. But, just to simplify things, you can run the `Demo.Api` profile in visual studio, as you can see below:
+
+![image](https://user-images.githubusercontent.com/97063562/235573491-6163767c-5aa6-4f2e-a685-4f44168b2c3c.png)
+
+![image](https://user-images.githubusercontent.com/97063562/235573572-c16ceb0d-5bee-4fb2-b4e6-8196e078c976.png)
 
 ## Setup SQL Server 2022 locally
 
