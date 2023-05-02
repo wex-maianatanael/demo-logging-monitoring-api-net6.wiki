@@ -113,7 +113,7 @@ It's also possible to define a global setup for the logging. With this, we avoid
 ```
 
 ## External Refs.
-- [Logging in .NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-6.0)
-- [Serilog](https://serilog.net/)
-- [Serilog.Sinks.Splunk](https://github.com/serilog-contrib/serilog-sinks-splunk)
-- [.NET Core 6 - Logging and Exception Handling](https://medium.com/codex/asp-net-core-6-logging-ad721d4b0cde)
+- [Logging in .NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-6.0) - Microsoft Official Doc.
+- [Serilog](https://serilog.net/) - Framework Official Doc.
+- [Serilog.Sinks.Splunk](https://github.com/serilog-contrib/serilog-sinks-splunk) - Framework Official Doc.
+- [.NET Core 6 - Logging and Exception Handling](https://medium.com/codex/asp-net-core-6-logging-ad721d4b0cde) - Medium Article
